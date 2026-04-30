@@ -1,6 +1,4 @@
 # dream-s.a.s-audio-to-midi
-WoW Soperano midi extractor thing
-
 
 # DREAM S.A.S. (v2) Technical Specification
 
@@ -48,3 +46,8 @@ DREAM SAM uses extended addressing for wavetable synthesis.
 3. **If `1111`**: Process as **Program Change** (16 bits total).
 4. **If `1000`**: Process as **Note Event** (16 bits total).
 5. **Else**: Advance pointer by **4 bits** and retry pattern match.
+
+---
+
+This project is meant to be the first actual attempt to reverse engineer the wow soperano 10 audio format.
+This aims to convert the propietary **sglist.dat** to all its equivalent midi files.
