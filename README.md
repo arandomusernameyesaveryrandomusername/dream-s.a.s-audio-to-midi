@@ -50,4 +50,4 @@ DREAM SAM uses extended addressing for wavetable synthesis.
 ---
 
 This project is meant to be the first actual attempt to reverse engineer the wow soperano 10 audio format.
-This aims to convert the propietary **sglist.dat** to all its equivalent midi files.
+This aims to convert the propietary **sgMsg.dat** to all its equivalent midi files.
